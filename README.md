@@ -13,7 +13,7 @@ Plan your training, log every set, learn every exercise, see your **live heart r
 ![Exercises](https://img.shields.io/badge/exercises-124-C0392B)
 ![Fitbit](https://img.shields.io/badge/Fitbit%20%2F%20Pixel%20Watch-Google%20Health%20API-1A73E8)
 
-[**Try the demo**](https://liftlog-neon-iota.vercel.app) · [**Self-host in 15 minutes**](docs/SETUP.md) · [**Connect your Fitbit**](docs/GOOGLE-HEALTH.md) · [**Install on iPhone**](docs/INSTALL-ON-PHONE.md)
+[**Try the demo**](https://liftlog-pi-puce.vercel.app) · [**Self-host in 15 minutes**](docs/SETUP.md) · [**Connect your Fitbit**](docs/GOOGLE-HEALTH.md) · [**Install on iPhone**](docs/INSTALL-ON-PHONE.md)
 
 </div>
 
@@ -69,7 +69,7 @@ Most workout apps want an account on *their* server, a subscription, and your da
 
 ### 1. Just look around (30 seconds)
 
-Open the [**live demo**](https://liftlog-neon-iota.vercel.app). Without signing in, everything is saved only in your browser.
+Open the [**live demo**](https://liftlog-pi-puce.vercel.app). Without signing in, everything is saved only in your browser.
 
 > The demo is a shared playground run by the project author. Do not rely on it for long-term data; host your own copy for that.
 
